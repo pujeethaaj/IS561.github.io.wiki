@@ -7,5 +7,5 @@ Hi! I'm  **Pujeethaa Jakka**. I am doing Masters in [Information Management](htt
 
 ![Sample diagram](Pujeethaa_snow.svg)
 
-## Check the [weather](https://weather.com/) to know if you are expecting a snow storm!!
+## Check the [weather](https://weather.com/weather/tenday/l/USIL0209:1:US) to know if you are expecting a snow storm!!
 
